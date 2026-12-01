@@ -70,6 +70,14 @@
             }
         ]
     },
+    "authors": [
+        {
+          "id": "314390592",
+          "title": "Anna Thalhammer",
+          "query": "payload.authors.id:314390592",
+          "image": "https://image.profil.at/images/cfs_square_300/9150952/anna-thcl.JPG"
+        }
+      ],
     "player": {
         "start_playlist": null,
         "playlists": [
