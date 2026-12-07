@@ -72,12 +72,54 @@
     },
     "authors": [
         {
-          "id": "314390592",
-          "title": "Anna Thalhammer",
-          "query": "payload.authors.id:314390592",
-          "image": "https://image.profil.at/images/cfs_square_300/9150952/anna-thcl.JPG"
+            "id": "314390592",
+            "title": "Anna Thalhammer",
+            "query": "payload.authors.id:314390592",
+            "image": "https://image.profil.at/images/cfs_square_300/9150952/anna-thcl.JPG"
+        },
+        {
+            "id": "314388683",
+            "title": "Gernot Bauer",
+            "query": "payload.authors.id:314388683",
+            "image": "https://image.profil.at/images/cfs_square_300/9219214/AEX_5126komment.jpg"
+        },
+        {
+            "id": "314388557",
+            "title": "Robert Treichler",
+            "query": "payload.authors.id:314388557",
+            "image": "https://image.profil.at/images/cfs_square_300/9014342/treichleraex_5731kf.JPG"
+        },
+        {
+            "id": "314390615",
+            "title": "Marina Delcheva",
+            "query": "payload.authors.id:314390615",
+            "image": "https://image.profil.at/images/cfs_square_300/9014328/delcheva.jpg"
+        },
+        {
+            "id": "314388533",
+            "title": "Sebastian Hofer",
+            "query": "payload.authors.id:314388533",
+            "image": "https://image.profil.at/images/cfs_square_300/9014330/hoferaex_6763.JPG"
+        },
+        {
+            "id": "314388581",
+            "title": "Alwin Schönberger",
+            "query": "payload.authors.id:314388581",
+            "image": "https://image.profil.at/images/cfs_square_300/9014336/schoenberger.jpg"
+        },
+        {
+            "id": "314388551",
+            "title": "Stefan Grissemann",
+            "query": "payload.authors.id:314388551",
+            "image": "https://image.profil.at/images/cfs_square_300/9014324/grissemannaex_6912kf.JPG"
+        },
+        {
+            "id": "314388662",
+            "title": "Jakob Winter",
+            "query": "payload.authors.id:314388662",
+            "image": "https://image.profil.at/images/cfs_square_300/9014341/winter%20f.jpg"
         }
-      ],
+    ],
     "player": {
         "start_playlist": null,
         "playlists": [
